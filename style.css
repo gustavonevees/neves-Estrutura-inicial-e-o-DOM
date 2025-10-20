@@ -1,0 +1,18 @@
+/*
+Arquivo: style.css
+Aula 1 — Estrutura e inspeção do DOM (introdução)
+*/
+
+/* Você pode adicionar estilos aqui futuramente.
+   Por exemplo, para testar a classe 'destaque':
+*/
+.destaque {
+    border: 1px solid blue;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #e6f0ff;
+}
+
+#elemento-principal {
+    color: darkgreen;
+}
